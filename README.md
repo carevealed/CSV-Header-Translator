@@ -27,16 +27,16 @@ That's it. `mapping.csv` ships with the tool, so you can translate right away.
 
 ## Translate a file
 
-Auto-detect the direction (recommended):
+Auto-detect the direction:
 
 ```
 python translate_headers.py yourfile.csv
 ```
 
-The tool looks at your headers, decides whether they're machine names or human
+The tool looks at your headers, determines whether they are machine names or human
 labels, and translates to the other side.
 
-Force a direction if you prefer:
+Force a direction (recommended):
 
 ```
 python translate_headers.py yourfile.csv --direction to-human
@@ -45,7 +45,7 @@ python translate_headers.py yourfile.csv --direction to-machine
 
 Because the mapping is unique on both sides, translating a file to human labels
 and back to machine names returns the **exact original headers** — useful for
-handing a readable file to a partner and re-machining their return.
+handing a readable file to a partner and re-mapping their corrected metadata for ingest.
 
 ## Translate a whole folder
 
@@ -105,7 +105,7 @@ use `--quoting all --line-ending lf`.
 
 Any header not found in `mapping.csv` is **kept as-is** (its column is never
 dropped) and listed in a report at the end of the run. If a skipped header looks
-like a machine field (it contains an underscore), the tool prints a reminder to
+like a machine field (it contains underscores), the tool prints a reminder to
 **contact the DAMS team** so the field can be added to the dictionary/mapping.
 
 ---
