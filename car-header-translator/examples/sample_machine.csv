@@ -1,0 +1,3 @@
+label,obj_call_number,obj_created_date__date_free,obj_creator__name_label_creator_role,obj_description
+Sample Oral History,OH-001,1975,"Smith, Jane",A short synthetic record for testing the translator.
+Another Item,OH-002,1980,"Doe, John",Second synthetic row. No real partner data here.
